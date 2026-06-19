@@ -60,24 +60,20 @@ Library-Management-System-LMS
 │
 ├── main.c
 ├── lms.h
-│
 ├── add_newbook.c
 ├── update_book.c
 ├── remove_book.c
 ├── search.c
 ├── view_all.c
 ├── print_books.c
-│
 ├── issue.c
 ├── ret_book.c
 ├── list_iss.c
 ├── iss_save.c
 ├── isload.c
-│
 ├── save.c
 ├── load.c
 ├── exit.c
-│
 └── Makefile
 ```
 
